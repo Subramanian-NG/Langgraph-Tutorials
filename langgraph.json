@@ -1,0 +1,9 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "dependencies": ["./"],
+  "graphs": {
+    "support_agent": "./hosted_support_agent.py:agent"
+  },
+  "env": "./.env",
+  "python_version": "3.12"
+}
